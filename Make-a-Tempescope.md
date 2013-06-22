@@ -1,22 +1,24 @@
 1. Building Tempescope
 
- 1.1 Building the casing
+ 1.1 [Overview](https://github.com/kenkawakenkenke/tempescope/wiki/1.1-Overview)
 
-  1.1.1 BOM
-
-  1.1.2 Cutting things
-
-  1.1.3 Sticking things together
-
- 1.2 Build the electronics
+ 1.2 Building the casing
 
   1.2.1 BOM
 
-  1.2.1 Build
+  1.2.2 Cutting things
 
- 1.3 Piecing everything together
+  1.2.3 Sticking things together
 
- 1.4 Testing
+ 1.3 Build the electronics
+
+  1.3.1 BOM
+
+  1.3.1 Build
+
+ 1.4 Piecing everything together
+
+ 1.5 Testing
 
 2. Building the Remote
 
