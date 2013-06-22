@@ -2,13 +2,13 @@
 
  1.1 [Overview](https://github.com/kenkawakenkenke/tempescope/wiki/1.1-Overview)
 
- 1.2 Building the casing
+ 1.2 [Building the Casing](https://github.com/kenkawakenkenke/tempescope/wiki/1.2-Building-the-Casing)
 
-  1.2.1 BOM
+   1.2.1 BOM
 
-  1.2.2 Cutting things
+   1.2.2 Cutting things
 
-  1.2.3 Sticking things together
+   1.2.3 Sticking things together
 
  1.3 Build the electronics
 
