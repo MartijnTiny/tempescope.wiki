@@ -2,7 +2,7 @@ List of instruction pages for building your own Tempescope
 
 # 1. [Building Tempescope](https://github.com/kenkawakenkenke/tempescope/wiki/1.-Building-Tempescope)
 
-##1.1 [Building the Casing]https://github.com/kenkawakenkenke/tempescope/wiki/1.1-Building-the-Casing)
+##1.1 [Building the Casing](https://github.com/kenkawakenkenke/tempescope/wiki/1.1-Building-the-Casing)
 
 ###1.1.1 [Cutting the Parts](https://github.com/kenkawakenkenke/tempescope/wiki/1.1.1-Cutting-the-Parts)
 
