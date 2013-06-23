@@ -6,9 +6,7 @@ This thought led me to build Tempescope, a physical display that can reproduce w
 
 ![Tempescope on Bookshelf](https://raw.github.com/kenkawakenkenke/tempescope/gh-pages/images/hardware/tempescope_on_bookshelf_small.png)
 
-The device can simulates various weather conditions like
-
-clouds, rain, lightning, and sunset.
+The device can simulates various weather conditions like clouds, rain, lightning, and sunset.
 
 <img src="https://raw.github.com/kenkawakenkenke/tempescope/gh-pages/images/hardware/tempescope_cloudy_dark_small.png" height="150px">
 <img src="https://raw.github.com/kenkawakenkenke/tempescope/gh-pages/images/hardware/tempescope_rain_small.png" height="150px">
