@@ -1,4 +1,6 @@
-List of instruction pages for building your own Tempescope.  Start from the top and work your way down.
+[Tempescope Website](http://tempescope.com)
+List of instruction pages for building your own Tempescope.
+Start from the top and work your way down.
 
 # 1. [Building Tempescope](https://github.com/kenkawakenkenke/tempescope/wiki/1.-Building-Tempescope)
 
