@@ -4,7 +4,7 @@
 List of instruction pages for building your own Tempescope.
 Start from the top and work your way down.
 
-# 1. [Building Tempescope](https://github.com/kenkawakenkenke/tempescope/wiki/1.-Building-Tempescope)
+# 1. [Building OpenTempescope](https://github.com/kenkawakenkenke/tempescope/wiki/1.-Building-OpenTempescope)
 
 ##1.1 [Building the Casing](https://github.com/kenkawakenkenke/tempescope/wiki/1.1-Building-the-Casing)
 
@@ -16,10 +16,6 @@ Start from the top and work your way down.
 
 ###1.2.1 [Build](https://github.com/kenkawakenkenke/tempescope/wiki/1.2.1-Build)
 
-#2. [Building the Remote](https://github.com/kenkawakenkenke/tempescope/wiki/2.-Building-the-Remote)
+#2. [Playing with OpenTempescope](https://github.com/kenkawakenkenke/tempescope/wiki/3.-Playing-with-Tempescope)
 
-##2.1 [Building the Electronics](https://github.com/kenkawakenkenke/tempescope/wiki/2.1-Building-the-Electronics)
-
-#3. [Playing with Tempescope](https://github.com/kenkawakenkenke/tempescope/wiki/3.-Playing-with-Tempescope)
-
-#4. [TODOs](https://github.com/kenkawakenkenke/tempescope/wiki/4.-TODOs)
+#3. [TODOs](https://github.com/kenkawakenkenke/tempescope/wiki/4.-TODOs)
