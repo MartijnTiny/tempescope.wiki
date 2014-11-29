@@ -1,4 +1,4 @@
 Welcome to the tempescope wiki!
 
-* [What's OpenTempescope?](https://github.com/kenkawakenkenke/tempescope/wiki/What's-a-Tempescope%3F)
+* [What's OpenTempescope?](https://github.com/kenkawakenkenke/tempescope/wiki/What's-OpenTempescope%3F)
 * [Make an OpenTempescope](https://github.com/kenkawakenkenke/tempescope/wiki/1.-Building-OpenTempescope)
